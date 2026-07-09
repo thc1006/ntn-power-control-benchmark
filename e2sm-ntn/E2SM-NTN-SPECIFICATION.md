@@ -366,7 +366,7 @@ class NTNControlAction:
 
 ### 5.3 Report Format Definitions
 
-All E2SM-NTN messages use JSON encoding for simplicity and compatibility with xApps. Production implementations should use ASN.1 PER (Packed Encoding Rules) for efficiency.
+E2SM-NTN messages are specified with an ASN.1 module (`asn1/E2SM-NTN-v1.asn1`) and encoded on the wire with ASN.1 PER (Packed Encoding Rules), implemented in `asn1_codec.py`; this is ~70-93% smaller than an equivalent JSON encoding (see `benchmark_asn1.py`). A JSON form is retained for readability and as the size-comparison baseline.
 
 ---
 
