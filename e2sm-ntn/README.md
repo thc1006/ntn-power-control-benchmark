@@ -5,8 +5,9 @@ expose NTN radio state and accept transmit-power / PRB control over the O-RAN E2
 interface.
 
 Stock service models do not carry what an NTN power-control xApp needs: E2SM-KPM
-reports aggregate counters, and E2SM-RC's control styles do not include a per-UE
-uplink transmit-power action tied to a satellite link budget. E2SM-NTN adds
+reports aggregate counters, and while E2SM-RC now includes a generic uplink
+transmit-power control feature, it carries none of the NTN link-budget state (per-UE
+SINR / BLER, satellite geometry) that a satellite power-control policy must observe. E2SM-NTN adds
 (i) an indication carrying per-UE SINR / BLER / throughput / SLA margin plus
 satellite geometry (elevation, slant range, Doppler), and (ii) a control message
 carrying a transmit-power and PRB decision, with a compact ASN.1 PER wire
