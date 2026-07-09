@@ -1,0 +1,13 @@
+ntn-power-control-benchmark
+Copyright 2026 Hsiu-Chi Tsai (ORCID 0000-0001-7421-8027)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository accompanies the paper:
+  "Physics-Grounded Deep Reinforcement Learning for Power Control in LEO
+   Non-Terrestrial O-RAN: A QoS-Power Pareto and Cross-Orbit Robustness Study."
+
+Third-party data:
+  Satellite two-line element sets (TLEs) under data/tle/ were retrieved from
+  CelesTrak (https://celestrak.org) and are redistributed for reproducibility of
+  the SGP4-derived LEO pass library.

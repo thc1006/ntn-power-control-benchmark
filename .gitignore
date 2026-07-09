@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Training outputs and artifacts (regenerate via the scripts)
+models/
+results/
+runs/
+tensorboard_logs/
+*.zip
+*.pt
+*.pth
+*_vecnorm.pkl
+
+# Generated figures (regenerate via build_figures.py / analyze_results.py)
+figures/
+*.aux
+*.out
+
+# E2SM benchmark outputs (regenerate via e2sm-ntn/benchmark_asn1.py)
+e2sm-ntn/asn1_vs_json_benchmark.png
+e2sm-ntn/benchmark_results.json
+
+# Build / log noise
+*.log
+build*.log
+
+# OS
+.DS_Store

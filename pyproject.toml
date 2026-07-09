@@ -1,0 +1,7 @@
+# Metadata + test configuration. The library modules are used flat (run scripts
+# from the repository root); this file is intentionally not a packaging target.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"

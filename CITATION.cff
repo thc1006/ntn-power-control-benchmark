@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite the accompanying paper."
+type: software
+title: "ntn-power-control-benchmark: a causal LEO-NTN uplink power-control RL environment and fair benchmark"
+abstract: >-
+  A causal, physics-grounded reinforcement-learning environment for LEO
+  non-terrestrial uplink power control (SGP4 geometry -> 3GPP TR-38.811 link
+  budget -> SINR -> CQI/BLER/throughput -> SLA), together with a fair family of
+  classical, closed-loop, and model-based baselines, a leakage-free sample-split
+  evaluation protocol, and an E2SM-NTN E2 service-model design.
+authors:
+  - family-names: Tsai
+    given-names: Hsiu-Chi
+    orcid: "https://orcid.org/0000-0001-7421-8027"
+repository-code: "https://github.com/thc1006/ntn-power-control-benchmark"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-07-09"
+keywords:
+  - non-terrestrial networks
+  - LEO satellite
+  - O-RAN
+  - power control
+  - deep reinforcement learning
+  - benchmark
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "Physics-Grounded Deep Reinforcement Learning for Power Control in LEO Non-Terrestrial O-RAN: A QoS-Power Pareto and Cross-Orbit Robustness Study"
+  authors:
+    - family-names: Tsai
+      given-names: Hsiu-Chi
+      orcid: "https://orcid.org/0000-0001-7421-8027"
+  year: 2026

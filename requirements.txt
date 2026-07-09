@@ -1,0 +1,18 @@
+# Core dependencies for ntn-power-control-benchmark.
+# Training runs on CPU (small MLP policy, environment-bound); no GPU is required.
+# For a byte-exact reproduction of the paper's numbers, use requirements-lock.txt.
+
+numpy>=1.26,<2.0          # <2.0 for torch<2.3 C-API (ABI) compatibility
+scipy>=1.11               # bootstrap CIs, Holm correction, logistic BLER
+torch>=2.2,<2.4           # 2.2/2.3 line pairs with the SB3 / Gymnasium versions below
+stable-baselines3>=2.3,<2.4
+gymnasium>=0.29,<0.30     # 0.29 step/seed contract expected by SB3 2.3
+sgp4>=2.23               # SGP4 propagation of the LEO pass library
+matplotlib>=3.7          # figures
+pytest>=8                # test suite (tests/test_causal_env.py; Quickstart step 1)
+
+# Optional (install as needed):
+#   asn1tools>=0.166       # only for e2sm-ntn/ (ASN.1 PER codec + size benchmark)
+#   redis                  # only for the optional live-xApp SDL path (drl_trainer.py; off by default)
+#   rliable                # optional; analyze_results.py falls back to an identical
+#                          #   built-in IQM + percentile-bootstrap estimator if absent
