@@ -12,6 +12,9 @@ authors:
   - family-names: Tsai
     given-names: Hsiu-Chi
     orcid: "https://orcid.org/0000-0001-7421-8027"
+  - family-names: Chung
+    given-names: Chia-Tung
+    orcid: "https://orcid.org/0009-0009-2596-8783"
 repository-code: "https://github.com/thc1006/ntn-power-control-benchmark"
 license: Apache-2.0
 version: "1.0.0"
@@ -31,4 +34,7 @@ preferred-citation:
     - family-names: Tsai
       given-names: Hsiu-Chi
       orcid: "https://orcid.org/0000-0001-7421-8027"
+    - family-names: Chung
+      given-names: Chia-Tung
+      orcid: "https://orcid.org/0009-0009-2596-8783"
   year: 2026
